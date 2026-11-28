@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohan Panda | Aspiring Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Rohan Panda, B.Tech CSE student at Government College of Engineering, Kalahandi and Aspiring Full Stack Developer.">
+
+  <!-- Friendly modern Google Font (Poppins) with system-font fallback in CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Non-sticky top anchor for "Back to Top" -->
+  <div id="top"></div>
+
+  <!-- Custom Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Rohan Panda Home">
+        <span class="logo-badge">RP</span>
+        <span class="logo-text">Rohan Panda</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#fun-fact" class="nav-link">Fun Fact</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <!-- Playful floating background shapes -->
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-3"></span>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content fade-in">
+          <p class="hero-greeting">👋 Hey there! I am</p>
+          <h1 class="hero-title">Rohan Panda</h1>
+          <p class="hero-subtitle">
+            <span class="typewriter-prefix">I'm a </span>
+            <span class="typewriter-text" id="typewriter-text" aria-live="polite">Aspiring Full Stack Developer</span>
+            <span class="typewriter-cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-cohort">
+            🚀 Member of the <strong>CodeBreakers Full Stack Development Cohort</strong>, GCE Kalahandi
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Contact me ✨</a>
+            <a href="#projects" class="btn btn-secondary">See Projects 💻</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrapper fade-in">
+          <div class="hero-avatar" role="img" aria-label="Rohan Panda initials RP">
+            <span class="avatar-initials">RP</span>
+          </div>
+          <span class="avatar-badge" aria-hidden="true">🏸</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section-title fade-in">About Me <span aria-hidden="true">👨‍💻</span></h2>
+        <div class="about-card glass-card fade-in">
+          <p class="about-text">
+            Hi! I'm <strong>Rohan Panda</strong>, an <strong>Aspiring Full Stack Developer</strong> currently pursuing a
+            <strong>Bachelor of Technology in Computer Science and Engineering (CSE)</strong> at
+            <strong>Government College of Engineering, Kalahandi</strong> (Year: [YOUR YEAR]).
+          </p>
+          <p class="about-text">
+            I am an active member of the <strong>CodeBreakers Full Stack Development Cohort, GCE Kalahandi</strong>,
+            where I enjoy sharpening my problem-solving skills and building interactive web experiences.
+            When I'm away from my keyboard, you'll most likely find me on the court <strong>playing badminton</strong> 🏸!
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-pill">🎓 B.Tech CSE, GCE Kalahandi</div>
+            <div class="highlight-pill">💻 CodeBreakers FSD Cohort</div>
+            <div class="highlight-pill">🏸 Badminton Enthusiast</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section-title fade-in">My Skills <span aria-hidden="true">⚡</span></h2>
+        <p class="section-subtitle fade-in">Grouped by Languages, Backend, and Core fundamentals.</p>
+
+        <div class="skills-grid">
+          <!-- Languages Group -->
+          <article class="skill-group glass-card fade-in">
+            <h3 class="skill-group-title">🗣️ Languages</h3>
+
+            <div class="skill-item" data-level="85">
+              <div class="skill-header">
+                <span class="skill-name">C</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="C skill level">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" data-level="80">
+              <div class="skill-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Python skill level">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" data-level="78">
+              <div class="skill-header">
+                <span class="skill-name">Java</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Java skill level">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Backend Group -->
+          <article class="skill-group glass-card fade-in">
+            <h3 class="skill-group-title">🛠️ Backend</h3>
+
+            <div class="skill-item" data-level="75">
+              <div class="skill-header">
+                <span class="skill-name">Node.js</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js skill level">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Core Group -->
+          <article class="skill-group glass-card fade-in">
+            <h3 class="skill-group-title">🧠 Core</h3>
+
+            <div class="skill-item" data-level="82">
+              <div class="skill-header">
+                <span class="skill-name">Data Structures and Algorithms (DSA)</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Data Structures and Algorithms skill level">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section-title fade-in">Projects <span aria-hidden="true">🚀</span></h2>
+        <p class="section-subtitle fade-in">Interactive web applications I have built and what's coming next.</p>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card fade-in">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">🧩</span>
+              <h3 class="project-title">CodeQuiz</h3>
+            </div>
+            <p class="project-description">
+              An interactive web dev quiz game with a timer, streaks, and high scores.
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-outline project-btn" aria-label="View CodeQuiz project">View →</a>
+          </article>
+
+          <article class="project-card glass-card fade-in">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">⌨️</span>
+              <h3 class="project-title">TypeRush</h3>
+            </div>
+            <p class="project-description">
+              A typing speed game with live WPM and accuracy.
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-outline project-btn" aria-label="View TypeRush project">View →</a>
+          </article>
+
+          <article class="project-card project-placeholder glass-card fade-in">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">✨</span>
+              <h3 class="project-title">Your next project</h3>
+            </div>
+            <p class="project-description">
+              A placeholder for my upcoming Full Stack Development project with the CodeBreakers cohort.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Full Stack</span>
+              <span class="tag">Coming Soon</span>
+            </div>
+            <a href="#" class="btn btn-outline project-btn" aria-label="View upcoming project">View →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements section" id="achievements">
+      <div class="container">
+        <h2 class="section-title fade-in">Achievements <span aria-hidden="true">🏆</span></h2>
+        <p class="section-subtitle fade-in">Milestones from hackathons and cohort learning.</p>
+
+        <div class="counters-grid fade-in">
+          <div class="counter-card glass-card">
+            <span class="counter-number" data-target="2">0</span>
+            <span class="counter-label">Hackathon Tiers (State &amp; National)</span>
+          </div>
+          <div class="counter-card glass-card">
+            <span class="counter-number" data-target="5">0</span>
+            <span class="counter-label">Core Tech Skills</span>
+          </div>
+          <div class="counter-card glass-card">
+            <span class="counter-number" data-target="2">0</span>
+            <span class="counter-label">Interactive Web Games</span>
+          </div>
+        </div>
+
+        <div class="timeline fade-in">
+          <div class="timeline-item glass-card">
+            <span class="timeline-badge">🇮🇳 National Level</span>
+            <h3 class="timeline-title">National-Level Hackathons</h3>
+            <p class="timeline-text">
+              Participated in multiple national-level hackathons, collaborating under tight deadlines to build and pitch creative tech solutions.
+            </p>
+          </div>
+          <div class="timeline-item glass-card">
+            <span class="timeline-badge">🏅 State Level</span>
+            <h3 class="timeline-title">State-Level Hackathons</h3>
+            <p class="timeline-text">
+              Participated in multiple state-level hackathons, strengthening teamwork, rapid prototyping, and problem-solving skills.
+            </p>
+          </div>
+          <div class="timeline-item glass-card">
+            <span class="timeline-badge">💻 Cohort</span>
+            <h3 class="timeline-title">CodeBreakers FSD Cohort</h3>
+            <p class="timeline-text">
+              Member of the CodeBreakers Full Stack Development Cohort at Government College of Engineering, Kalahandi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun Fact / Badminton Rally Section -->
+    <section class="fun-fact section" id="fun-fact">
+      <div class="container">
+        <h2 class="section-title fade-in">Fun Fact: Badminton Rally! <span aria-hidden="true">🏸</span></h2>
+        <div class="rally-card glass-card fade-in">
+          <p class="rally-intro">
+            My favorite hobby is <strong>playing badminton</strong>. Click the shuttlecock below to keep a rally going!
+          </p>
+
+          <div class="rally-arena">
+            <button
+              type="button"
+              class="shuttlecock-btn"
+              id="shuttlecock-btn"
+              aria-label="Hit the shuttlecock to increase rally count"
+            >
+              <span class="shuttlecock-emoji" id="shuttlecock-emoji" aria-hidden="true">🏸</span>
+            </button>
+          </div>
+
+          <div class="rally-stats">
+            <p class="rally-score">Current Rally: <strong id="rally-count">0</strong></p>
+            <p class="rally-message" id="rally-message">Tap the racket to serve!</p>
+          </div>
+
+          <button type="button" class="btn btn-secondary btn-sm" id="rally-reset">Reset Rally</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section-title fade-in">Get In Touch <span aria-hidden="true">📬</span></h2>
+        <p class="section-subtitle fade-in">Have a question or want to connect? Reach out directly or send a message!</p>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card fade-in">
+            <h3 class="contact-heading">Contact Details</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:8956311778" class="contact-link">8956311778</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:[YOUR EMAIL]" class="contact-link">[YOUR EMAIL]</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">🐙</span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="#" class="contact-link">[YOUR LINK]</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">💼</span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="#" class="contact-link">[YOUR LINK]</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form glass-card fade-in" id="contact-form" novalidate>
+            <h3 class="contact-heading">Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              >
+              <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              >
+              <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                class="form-input"
+                placeholder="Write at least 10 characters..."
+                required
+              ></textarea>
+              <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message 🚀</button>
+            <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Rohan Panda. Built for CodeBreakers Full Stack Development Cohort.</p>
+      <a href="#top" class="btn btn-secondary back-to-top" id="back-to-top" aria-label="Back to top">
+        ↑ Back to Top
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
